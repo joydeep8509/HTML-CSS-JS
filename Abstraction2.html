@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // Defining class in a Traditional Way.
+function Vehicle(name, maker, engine) {
+	this.name = name,
+		this.maker = maker,
+		this.engine = engine
+};
+
+Vehicle.prototype.getDetails = function () {
+	document.write('The name of the bike is ' + this.name);
+}
+
+let bike1 = new Vehicle('Hayabusa ', 'Suzuki ', '1340cc ');
+let bike2 = new Vehicle('Ninja ', 'Kawasaki ', '998cc ');
+
+
+
+document.write(bike1.name);
+document.write(bike1.maker);
+document.write(bike1.engine);
+document.write(bike1.getDetails());
+
+console.log(bike2.name);
+console.log(bike2.maker);
+console.log(bike2.engine);
+    </script>
+</body>
+</html>

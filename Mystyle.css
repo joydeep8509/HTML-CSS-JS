@@ -1,0 +1,26 @@
+body {
+    
+    background:gray;
+    background-color: rgb(136, 200, 207);
+  }
+  
+  h1 {
+    color:green;
+    margin-left: 20px;
+    text-align:center;
+    font-size: large;
+    font-weight: 300px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+  }
+  p{
+
+color:blue;
+margin: 30px;
+font-size:large;
+text-align: center;
+text-decoration: dashed;
+font-weight: 600;
+font-style: initial;
+
+  }

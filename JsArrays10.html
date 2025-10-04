@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="res">
+        <button onclick="pop()">
+            POP
+        </button>
+        <button onclick="push()">
+            PUSH
+        </button>
+        <button onclick="slice()">
+            SLICE
+        </button>
+        <button onclick="reverse()">
+            REVERSE
+        </button>
+        <button onclick="shift()">
+            SHIFT
+        </button>
+    </div>
+
+    <script type="text/javascript">
+                             // 1st
+        // var cars = [];  //declaration..
+        //  cars = ["Audi" , "bmw" , "mahindra"];
+        //  document.write(cars[1])
+        // console.log(cars[0])
+
+                            // 2nd
+
+        var fruits=["mango" , "apple" , "pineapple" , "banana"]
+        var vegitable = ["potato" , "onion" , "ginger"]
+
+        // var shop = vegitable.concat(fruits);
+    //    var flag = Array.isArray(fruits);
+        // var flag = fruits.valueOf();
+        // var flag = fruits.join(" | ")
+    //    var flag = fruits.indexOf("apple")
+
+       document.write("<h1>" +shop+"</h1>")
+        document.write("<h1>" +flag+"</h1>")
+       
+
+                            // 3rd
+        var demo = fruits;
+        // document.getElementById('res').innerText = demo;
+
+        function pop()
+        {
+            demo.pop();
+            document.getElementById('res').innerText = demo;
+        }
+        function push(){
+            var x = prompt("Enter a fruit : " , "")
+            demo.push(x);
+            document.getElementById('res').innerText = demo;
+        }
+
+        function slice(){
+            var x = demo.slice(0 , 3)
+            document.getElementById('res').innerText = x;
+        }
+
+        function reverse(){
+            demo.reverse()
+            document.getElementById('res').innerText = demo;
+        }
+
+        function shift(){
+            var x = demo.shift()
+            document.getElementById('res').innerText = x;
+        }
+
+
+
+    </script>
+</body>
+
+
+
+</html>

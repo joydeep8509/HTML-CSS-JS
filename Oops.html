@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // Defining object
+let person = {
+	first_name: 'Mukul',
+	last_name: 'Latiyan',
+
+	//method [$el:jsp/ dolar object / Expresion tag]
+	getFunction: function () {
+		return (`The name of the person is 
+		${person.first_name} ${person.last_name}`)
+	},
+	//object within object
+	phone_number: {
+		mobile: '8765432101',
+		landline: '67897890'
+	}
+}
+console.log(person.getFunction());
+document.write("LandLineNumber :"+person.phone_number.landline);
+
+
+    </script>
+    
+</body>
+</html>

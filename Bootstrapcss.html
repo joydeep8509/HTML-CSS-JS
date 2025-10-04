@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+
+    <title>Create a new Account</title>
+ <style>
+    .container{
+        background-color: rgb(237, 144, 51);
+    
+    }
+
+    .devider{
+        position: relative;
+        text-align: center;
+        margin: 15px 0px;
+      
+    
+
+    }
+    .devider span{
+        pad: 8px;
+        position: relative;
+        font-size: 20px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        z-index: 2  !important;
+       
+    }
+    .devider:after{
+        content: "";
+        position: absolute;
+        width: 100%;
+        border-bottom:2px solid #ddd ;
+        top: 50%;
+        left:0%;
+        z-index: 1;
+    
+    }
+ </style>
+  </head>
+  <body>
+    <!-- going to start signg-up design  -->
+    <div class="container" >
+
+        <div class="card bg-info">
+
+            <div class="card-body mx-auto">
+              <h3 class="card-title mt-3 text-center">Create Account</h3>
+              <p class="text-center">Get Hopping Your Online Market in best way.....;)</p>
+            </div>
+                <a href="#!" class="btn btn-block btn-danger">
+                    <i class="fab fa-google"></i>
+                    Login With Google</a>
+                    <a href="#!" class="btn btn-block btn-primary">
+                        <i class="fab fa-facebook-f"></i>
+                        Login With facebook</a>
+                     <p class="devider">
+                        <span class="bg-light">OR</span>
+                     </p>
+                     <!-- Form started -->
+                     <form action="#">
+
+                            <!--name field-->
+                        <div class="form-group input-group">
+                            <div class="input-group-prepend">
+                                <span class="input-group-text">
+                                    <i class="fa fa-user"></i>
+                                    
+                                </span>
+
+                            </div>
+                            
+                          <input type="text" 
+                          class="form-control"
+                           id="exampleInputName" 
+                           aria-describedby="Help"
+                            placeholder="Enter Name">
+                        </div>
+ 
+                                     <!--email field-->
+
+                                     <div class="form-group input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text">
+                                                <i class="fa fa-envelope"></i>
+                                            </span>
+            
+                                        </div>
+                         <input type="email"
+                          class="form-control" 
+                          id="exampleInputEmail1" aria-describedby="emailHelp"
+                           placeholder="Enter Email"> 
+                           </div> 
+                                   <!--phone field-->
+
+                                   <div class="form-group input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text">
+                                            <i class="fa fa-phone"></i>
+                                        </span>
+                                     </div>
+                                     <select class="custom-select" style="max-width: 80px;" >
+                                        <option >+91</option>
+                                        <option >+92</option>
+                                        <option >+93</option>
+                                        <option >+94</option>
+                                     </select>
+                     <input type="number"
+                      class="form-control" 
+                      id="exampleInputEmail1" aria-describedby="PhoneHelp"
+                       placeholder="Enter Contact Number"> 
+                       </div> 
+                                   <!--gender field-->
+
+                                   <div class="form-group input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text">
+                                            <i class="fa fa-mars-double"></i>
+                                        </span>
+                                     </div>
+                                     <select class="form-control"  >
+                                        <option selected disabled>--Gender--</option>
+                                        <option >Female</option>
+                                        <option >Male</option>
+
+                                     </select> 
+                       </div> 
+                                   <!--usertype-->
+
+                                   <div class="form-group input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text">
+                                            <i class="fa fa-building"></i>
+                                        </span>
+        
+                                    </div>
+                                    <select class="form-control"  >
+                                        <option selected disabled>--Select-type--</option>
+                                        <option >Student</option>
+                                        <option >Service</option>
+                                        <option >Business</option>
+                                        <option >Household</option>
+                                     </select>
+                       </div> 
+                                   <!--password field-->
+
+                                   <div class="form-group input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text">
+                                            <i class="fa fa-lock"></i>
+                                        </span>
+        
+                                    </div>
+                     <input type="password"
+                      class="form-control" 
+                      id="exampleInputEmail1" aria-describedby="emailHelp"
+                       placeholder="Enter Password"> 
+                       </div> 
+                                 <!--re-password field-->
+
+                                 <div class="form-group input-group">
+                                    <div class="input-group-prepend">
+                                        <span class="input-group-text">
+                                            <i class="fa fa-unlock"></i>
+                                        </span>
+        
+                                    </div>
+                     <input type="password"
+                      class="form-control" 
+                      id="exampleInputEmail1" aria-describedby="emailHelp"
+                       placeholder=" Repeat Password"> 
+                       </div> 
+                       <button type="submit" class="btn btn-block btn-outline-secondary">Create Account</button>
+                       <p class="text-center mt-4">Have an Account? <a href="#">Login:)</a></p>
+
+
+                    </form>
+
+
+
+                     <!--end of form-->
+
+
+
+        </div>
+    </div>
+
+    
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="res">
+        <button onclick="getDate()">Date</button>
+        <button onclick="getYear()">Year</button>
+        <button onclick="getMonth()">Month</button>
+        <button onclick="getHour()">Hour</button>
+        <button onclick="getToDate()">Date</button>
+        <button onclick="getDay()">Day</button>
+        <button onclick="getMin()">Minutes</button>
+
+    </div>
+    <script type="text/javascript">
+        var date = new Date();
+        function getDate(){
+            document.getElementById('res').innerText = date;
+        }
+        function getYear(){
+            document.getElementById('res').innerText = date.getFullYear();
+        }
+        function getMonth(){
+            document.getElementById('res').innerText = date.getMonth()+1;
+        }
+        function getHour(){
+            document.getElementById('res').innerText = date.getHours();
+        }
+        function getToDate(){
+            document.getElementById('res').innerText = date.getDate();
+        }
+        function getDay(){
+            document.getElementById('res').innerText = date.getDay();
+        }
+        function getMin(){
+            document.getElementById('res').innerText = date.getMinutes();
+        }
+
+
+    </script>
+</body>
+
+</html>
